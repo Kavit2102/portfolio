@@ -88,7 +88,7 @@ export function DigitalTwin() {
 
         {hasOpened && (
           <div className="twin-chat">
-            <div className="twin-messages" role="log" aria-live="polite">
+            <div className="twin-messages" role="log" aria-live="polite" aria-busy={isSending}>
               {messages.length === 0 && (
                 <div className="twin-welcome">
                   <p className="twin-prompt">$ ./meet_kavit --chat</p>
